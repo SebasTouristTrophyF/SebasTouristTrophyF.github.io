@@ -16,6 +16,7 @@ author_profile: true
 7. Xuekang Zhu, Kaiwen Feng, Ruifeng Wang, Xiwen Wang, Xiaochen Ma, Bo Du, Changjiang Jiang, Chenfan Qu, Songyu Ye, Xia Du, **Wentao Feng**, Jian Liu, Ji-Zhe Zhou, "Can We Model the Artifacts Explicitly? Disentangle Artifacts via Pairwise Edit Relations for Image Manipulation Localization", in Proceedings of the Advances in Neural Information Processing Systems 39 (NeurIPS 2026) Main Conference Track, Dec. 2026. (**CCF-A**)
 8. Jiazhong Zhou, Jianfeng Liu, **Wentao Feng**, Jinbing Wei, Yifan Tang, Yisong Ding, "A Review of Multimodal Learning with Data Structure Alignment and Fusion in Deep Underground Engineering", Rock Mechanics and Rock Engineering, Nov. 2026. (**CAS Journal Ranking Q1Top**)
 9. Yongcheng Liu, Rui Huang, Jingwen Yu, Ming Hu*, **Wentao Feng\***, Jizhe Zhou, Qing Ye, Shudong Huang, Jiancheng Lv, "Neural operator methods integrating mathematical and physical knowledge", Journal of Sichuan University (Natural Science Edition), Vol. 63(1), pp. 100-110, Dec. 2025. (**Ei Compendex**)
+10. Michael Z. Hou, ..., **Wentao Feng**, ..., Heping Xie, "From Himalayan transboundary glacier hazards and European heatwaves to actionable climate finance: quantified allocation, tiered governance and a COP31 implementation pathway for the Global Climate Responsibility and Resilience Fund", Carbon Neutral Systems, Vol. 2(23), pp. 1-15, Nov. 2026.  
 
 2025
 ----
